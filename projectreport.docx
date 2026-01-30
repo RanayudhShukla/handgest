@@ -1,0 +1,95 @@
+PROJECT REPORT
+AI-Based Hand Gesture Controlled Media Player with Privacy and Security
+
+1. Introduction
+
+    This project is an AI-based hand gesture recognition system designed to control media playback using a webcam. Instead of using a keyboard or
+    mouse, users can control Play, Pause, Next Track, Previous Track, Volume Up, and Volume Down using hand gestures.The system uses computer vision
+    and machine learning to detect hand movements in real time. It focuses on accuracy, stability, privacy protection, and cybersecurity to ensure
+    safe and reliable usage.
+
+2. Objectives
+
+    -To develop a real-time hand gesture recognition system
+    -To control media playback without physical input devices
+    -To reduce accidental and repeated command execution
+    -To ensure user privacy by avoiding biometric storage
+    -To implement cybersecurity and safe execution mechanisms
+
+3. Technologies Used
+
+    -Python – Core programming language
+    -OpenCV – Webcam video processing
+    -MediaPipe – Hand landmark detection
+    -NumPy – Numerical and mathematical operations
+    -Scikit-learn – Machine learning model training
+    -PyAutoGUI – Keyboard media control automation
+    -Pickle – Model storage and loading
+
+4. System Overview
+
+    The system captures live video from a webcam and detects hand landmarks using MediaPipe. These landmarks are converted into numerical features, 
+    normalized for consistency, and passed into a trained machine learning model.The model predicts the gesture type, which is validated using
+    confidence filtering and stability checks. Once confirmed, the corresponding media control command is executed using PyAutoGUI.
+
+5. Gesture Mapping
+
+    Label 0 – Pause
+    Label 1 – Play
+    Label 2 – Next Track
+    Label 3 – Previous Track
+    Label 4 – Volume Up
+    Label 5 – Volume Down
+
+    Each gesture is designed to be visually distinct to improve prediction accuracy.
+
+6. Key Features
+
+    6.1 Real-Time Gesture Recognition
+
+        The system detects hand gestures in real time using a webcam with low latency.
+
+    6.2 Gesture Confirmation System
+
+        A gesture must remain stable across multiple frames before being accepted. This prevents accidental triggers.
+
+    6.3 Spam Prevention
+
+        Repeated triggering of Play, Pause, Next, and Previous commands is blocked.
+        Volume Up and Volume Down are allowed to repeat continuously when gestures are held.
+
+    6.4 Prediction Smoothing
+
+        A history buffer is used to smooth predictions and reduce random errors.
+
+    6.5 Confidence Filtering
+
+        Low-confidence predictions are ignored to improve reliability.
+
+    6.6 Privacy Protection
+
+        No face data is recorded
+        No fingerprint data is stored
+        No personal identity is tracked
+        No images or videos are saved
+        All processing happens locally on the user's computer
+
+    6.7 Cybersecurity Measures
+
+        Only safe keyboard commands are executed
+        All executed commands are logged for monitoring
+        No internet communication or cloud processing is used
+
+7. Future Enhancements
+
+    -Deep learning–based gesture recognition
+    -Mobile phone integration
+    -Multi-user gesture profiles
+    -Voice and gesture combined control
+    -Converting the project into a standalone desktop application
+    
+8. Conculsion
+
+    This project successfully demonstrates a secure, privacy-friendly, and real-time hand gesture–controlled media system. It provides a modern 
+    and touch-free way to interact with media applications while ensuring user privacy and cybersecurity.The system is suitable for academic 
+    projects, hackathons, portfolio demonstrations, and real-world automation use cases.
